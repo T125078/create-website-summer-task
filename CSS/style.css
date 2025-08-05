@@ -1,0 +1,127 @@
+@charset "utf-8";
+body{
+  background-color: white;}
+header{
+  position: relative;
+  top: 0px;
+  left: 0px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  background-color: #ddd;
+  justify-content: space-around;
+  h1{
+    font-size: 35px;
+  }
+  a{
+    color: blue;
+  }
+}
+main{
+  height: 800px;
+}
+#loading {
+  transition: all 2s;
+  background-color: #ddd;
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+.loaded{
+  opacity: 0;
+  visibility: hidden;
+}
+.changeroom{
+  color: blue;
+}
+#map{
+  display: grid;
+  gap: 0;
+  position: relative;
+  top: 120px;
+  left: 30px;
+  /* grid-template-columns: repeat(16,minmax(30px,30px));; */
+  .map0{
+    background-color: #d8a855;
+    height: 30px;
+    width: 30px;
+    gap: 0;
+  }
+  .map1{
+    background-color: black;
+    height: 30px;
+    width: 30px;
+    gap: 0;
+  }
+  .map2{
+    background-color: red;
+    height: 30px;
+    width: 30px;
+    gap: 0;
+  }
+  .map3{
+    background-color: red;
+    height: 30px;
+    width: 30px;
+    gap: 0;
+  }
+  .map4{
+    background-color: red;
+    height: 30px;
+    width: 30px;
+    gap: 0;
+  }
+  .map5{
+    background-color: red;
+    height: 30px;
+    width: 30px;
+    gap: 0;
+  }
+}
+a{
+    color: blue;}
+.move{
+  position: relative;
+  top: 0px;
+  left: 0px;
+  gap: 10px;
+  margin: 10px;
+  width: 100px;
+  height: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+footer{
+  position: relative;
+  bottom:0px;
+  left: 0px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  background-color: #555;
+  justify-content: space-around;
+  h1{
+    font-size: 35px;
+  }
+  a{
+    color: blue;
+  }
+}
+#move_main_object{
+  height: 1fr;
+}
+
+/* room2 */
+form{
+  display: flex;
+  label{
+    padding: 10px;
+  }
+}
+
+/* room3 */
+.hint{
+  color: white;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="CSS/reset.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <script src="script/script.js" defer></script>
+</head>
+<body>
+  <!-- ヘッダー -->
+   <header>
+    <h1>Escape Pages?</h1>
+    <a href="rule.html">遊び方</a>
+   </header>
+  <!-- ロード画面 -->
+  <div id="loading">
+    <img class="loadimg" src="img/load.png" alt="読み込み中">
+  </div>
+  <main>
+  <div class="move">
+  <void></void>
+  <button id="move_main_ob_up">up</button>
+  <void></void>
+  <button id="move_main_ob_left">left</button>
+  <void></void>
+  <button id="move_main_ob_right">right</button>
+  <void></void>
+  <button id="move_main_ob_down">down</button>
+  <void></void>
+  </div>
+  <makelink id="make_link"></makelink>
+  <div class="map">
+    <!-- <div id="map" style="grid-template-columns: repeat(16,minmax(30px,30px))"></div> -->
+  </div>
+  <div id="move_main_object"><img src="img/main_char.png" style="position: relative; top: 60px; left: 60px;"></div>
+  </main>
+<footer>
+  <h1>Escape Pages?</h1>
+  <a href="rule.html">遊び方</a>
+</footer>
+</body>
+</html>
